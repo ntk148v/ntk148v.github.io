@@ -5,7 +5,9 @@ theme = "shibui"
 enableGitInfo = true
 
 [params]
-# (Optional, default true): Controls table of contents visibility on right side of pages.
+# Enable the sticky table of contents on wide screens.
+stickytoc = true
+# (Optional, default true): Controls table of contents visibility.
 # Start and end levels can be controlled with markup.tableOfContents setting.
 toc = true
 # (Optional, default true) Enables comments template on pages
